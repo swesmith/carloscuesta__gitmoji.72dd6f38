@@ -1,0 +1,19 @@
+{
+  "name": "gitmoji",
+  "private": true,
+  "engines": {
+    "node": "22",
+    "pnpm": ">=8"
+  },
+  "scripts": {
+    "prepare": "husky install",
+    "dev": "pnpm turbo --parallel dev"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "3.6.2",
+    "turbo": "2.5.8"
+  },
+  "packageManager": "pnpm@8.6.2"
+}
